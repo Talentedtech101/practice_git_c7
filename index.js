@@ -43,4 +43,5 @@ async function calculateTaxButton() {
 }
 
 calculateTaxButton()
+console.log("This will run before the tax calculation is done")
 
